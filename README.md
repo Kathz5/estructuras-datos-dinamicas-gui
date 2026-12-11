@@ -15,6 +15,6 @@ Aplicación de escritorio desarrollada en **Java Swing** orientada a la visualiz
 
 ## Cómo ejecutar el proyecto
 1. Clona este repositorio:
-   ```bash
-git clone [https://github.com/Kathz5/estructuras-datos-dinamicas-gui.git](https://github.com/Kathz5/estructuras-datos-dinamicas-gui.git)
+```bash
+git clone https://github.com/Kathz5/estructuras-datos-dinamicas-gui.git
 ```
